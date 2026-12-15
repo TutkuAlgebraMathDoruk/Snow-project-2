@@ -107,9 +107,9 @@ body {
 }
 
 .food-text {
-  font-size: 1.125rem;
+  font-size: 1.12rem;
   color: #e0f2fe;
-  max-width: 46.875rem;
+  max-width: 46.87rem;
   line-height: 1.6;
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
 }
@@ -125,7 +125,7 @@ body {
 .feature {
   background: rgba(0, 0, 0, 0.55);
   border: 1px solid rgba(255, 255, 255, 0.2);
-  padding: 0.5rem 1.125rem;
+  padding: 0.5rem 1.12rem;
   border-radius: 1.5rem;
   font-size: 0.9rem;
   font-weight: bold;
@@ -163,7 +163,7 @@ body {
   color: #00e5ff;
   font-size: 0.75rem;
   font-weight: bold;
-  padding: 0.3125rem 0.75rem;
+  padding: 0.31rem 0.75rem;
   border-radius: 1.25rem;
   z-index: 2;
 }
@@ -313,7 +313,7 @@ body.rooms-page {
   font-size: 1.12rem;
   color: #ffffff;
   background: rgba(18, 26, 36, 0.65);
-  padding: 0.625rem 1.25rem;
+  padding: 0.62rem 1.25rem;
   border-radius: 0.75rem;
   max-width: 47rem;
   line-height: 1.6;
