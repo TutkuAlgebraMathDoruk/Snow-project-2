@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Page - Snow Hotel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="contact-page">
+
+  <!-- menü -->
+  <header>
+    <nav>
+      <ul class="snows">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="food.html">Dining and Breakfast</a></li>
+        <li><a href="recreation.html">Recreational Time Activities</a></li>
+        <li><a href="rooms.html">Rooms and Working Environment</a></li>
+        <li><a href="contact.html">Contact Page</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- üst resim -->
+  <section class="banner">
+    <img src="./assets/images/location.png" alt="Snow Hotel Dağ Zirvesi Konumu" />
+    <div class="banner-text">
+      <div class="hero-tag">
+        <span class="star">&#10022;</span> 7/24 RESEPSİYON & İLETİŞİM <span class="star">&#10022;</span>
+      </div>
+      <h1 class="contact-title">Bize Ulaşın</h1>
+      <p class="contact-text">
+        Rezervasyon, toplantı salonu ya da kış tatiliyle ilgili ne sormak isterseniz yazın veya arayın.
+      </p>
+    </div>
+  </section>
+
+  <main class="contact">
+
+    <!-- iletişim bilgileri ve form -->
+    <section class="contact-top">
+
+      <div class="contact-info">
+        <h2>İletişim & Konum Bilgileri</h2>
+        <p class="contact-desc">
+          Oda ya da çalışma alanı ayırtmak için bize aşağıdaki telefonlardan veya e-postadan ulaşabilirsiniz.
+        </p>
+
+        <div class="info-list">
+          <div class="info-item">
+            <span class="info-label">Açık Ofis Adresi:</span>
+            <p>Karlı Zirve Bulvarı No: 42, Ankara, 38400/ Türkiye</p>
+          </div>
+
+          <div class="info-item">
+            <span class="info-label">Telefon & WhatsApp:</span>
+            <p>+90 (312) 555 01 99 &nbsp;|&nbsp; +90 (530) 555 01 99</p>
+          </div>
+
+          <div class="info-item">
+            <span class="info-label">E-Posta:</span>
+            <p>reservation@snowhotel.com</p>
+          </div>
+
+          <div class="info-item">
+            <span class="info-label">Resepsiyon Çalışma Saatleri:</span>
+            <p>Haftanın her günü, 24 saat açık</p>
+          </div>
+        </div>
+
+        <div class="greeting">
+          <img src="./assets/images/sembol-1.png" alt="Season's Greetings Kardan Adam" />
+          <div class="greeting-text">
+            <h4>Season's Greetings!</h4>
+            <p>Kış boyunca tüm misafirlerimize sıcak çikolata bizden.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <h2>Mesaj & Rezervasyon Formu</h2>
+        <form class="snow-form" action="#" method="get">
+          <div class="form-group">
+            <label for="fullname">Adınız Soyadınız</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Örn: Ahmet Yılmaz" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-Posta Adresiniz</label>
+            <input type="email" id="email" name="email" placeholder="ornek@eposta.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Telefon Numaranız</label>
+            <input type="tel" id="phone" name="phone" placeholder="+90 5XX XXX XX XX" />
+          </div>
+
+          <div class="form-group">
+            <label for="topic">Konu</label>
+            <select id="topic" name="topic">
+              <option value="oda">Dağ Manzaralı Oda Rezervasyonu</option>
+              <option value="toplanti">Toplantı & Ortak Çalışma Odası (Work Area)</option>
+              <option value="aktivite">Buz Terapi & Kış Aktiviteleri</option>
+              <option value="diger">Diğer Sorular</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Mesajınız</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tarih aralığı veya özel taleplerinizi yazabilirsiniz..." required></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">Mesajı Gönder</button>
+        </form>
+      </div>
+
+    </section>
+
+    <!-- toplantı odası ve yılbaşı -->
+    <section class="contact-bottom">
+
+      <div class="contact-card">
+        <span class="rec-badge">KURUMSAL & UZAKTAN ÇALIŞMA</span>
+        <img src="./assets/images/work-area.jpg" alt="Toplantı ve Çalışma Odası" />
+        <div class="card-info">
+          <h3>Toplantı & Ortak Çalışma Odası</h3>
+          <p>
+            Uzaktan çalışan ekipler için toplantı odamız var. Yer ayırtmak için yukarıdaki numaradan bizi arayabilirsiniz.
+          </p>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <span class="rec-badge holiday-badge">KIŞ SEZONU ÖZEL</span>
+        <img src="./assets/images/sembol-2.png" alt="Merry Christmas Kış Konsepti" />
+        <div class="card-info">
+          <h3>Yeni Yıl & Kış Festivali Rezervasyonları</h3>
+          <p>
+            Aralık ve ocakta yılbaşı gala yemeği, kurabiye ve sıcak kakao ikramı, gruplara da indirim var. Erken rezervasyon fırsatları devam ediyor.
+          </p>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div class="footer-top">
+
+      <div class="footer-col">
+        <h3>SNOW HOTEL</h3>
+        <p>Karlı dağların zirvesinde rahat odalar, sessiz çalışma alanları ve kış aktiviteleri.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Hızlı Bağlantılar</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="food.html">Dining and Breakfast</a></li>
+          <li><a href="recreation.html">Recreational Activities</a></li>
+          <li><a href="rooms.html">Rooms & Workspace</a></li>
+          <li><a href="contact.html">Contact Page</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Bize Ulaşın</h4>
+        <p>Hayal Vadisi No: 47, Bolu</p>
+        <p>+90 (312) 555 01 99</p>
+        <p>reservation@snowhotel.com</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Snow Hotel Mountain Resort & Workspace. Tüm Hakları Saklıdır.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
